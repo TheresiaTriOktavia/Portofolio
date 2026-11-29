@@ -1,0 +1,90 @@
+@import "tailwindcss";
+
+:root {
+  /* Core Palette: Putih Tulang + Deep Maroon + 1-Tone Dusty Rose */
+  --background: #faf7f2;
+  --foreground: #1e1115;
+
+  --surface: #ffffff;
+  --surface-muted: #f2ebe2;
+  --border: #e5d8d0;
+
+  --primary: #4e0e1e;
+  --primary-hover: #3b0916;
+  --primary-foreground: #faf7f2;
+
+  --accent: #dfb6be;
+  --accent-strong: #c9919d;
+  --accent-text: #9e3349;
+  --accent-foreground: #3a0a16;
+
+  --muted-foreground: #634c52;
+  --ring: #4e0e1e;
+
+  --radius-pill: 9999px;
+  --radius-card: 1.25rem;
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-surface: var(--surface);
+  --color-surface-muted: var(--surface-muted);
+  --color-border: var(--border);
+  --color-primary: var(--primary);
+  --color-primary-hover: var(--primary-hover);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-accent: var(--accent);
+  --color-accent-strong: var(--accent-strong);
+  --color-accent-text: var(--accent-text);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-ring: var(--ring);
+
+  --font-sans: var(--font-sans);
+  --font-mono: var(--font-mono);
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background-color: var(--background);
+  color: var(--foreground);
+  font-family: var(--font-sans), ui-sans-serif, system-ui, sans-serif;
+  overflow-x: hidden;
+}
+
+/* Accessible keyboard focus indicator */
+:focus-visible {
+  outline: 2px solid var(--accent-text);
+  outline-offset: 3px;
+}
+
+@keyframes marquee-scroll {
+  0% {
+    transform: translateX(0%);
+  }
+  100% {
+    transform: translateX(-50%);
+  }
+}
+
+.animate-marquee {
+  animation: marquee-scroll 28s linear infinite;
+}
+
+.animate-marquee:hover {
+  animation-play-state: paused;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  .animate-marquee {
+    animation: none;
+  }
+}

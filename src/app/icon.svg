@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Theresia Tri Oktavia Monogram">
+  <circle cx="32" cy="32" r="30" fill="#4E0E1E" />
+  <circle cx="32" cy="32" r="26" fill="none" stroke="#DFB6BE" stroke-width="2" />
+  <path
+    d="M20 22h24v5.5h-9V45h-6V27.5h-9V22z"
+    fill="#FAF7F2"
+  />
+  <circle cx="44" cy="43" r="3.2" fill="#DFB6BE" />
+</svg>
