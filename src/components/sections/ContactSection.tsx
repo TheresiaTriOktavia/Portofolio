@@ -54,7 +54,7 @@ export function ContactSection({ contact, availability }: ContactSectionProps) {
 
             <div className="relative z-10 grid grid-cols-1 items-center gap-8 lg:grid-cols-12 lg:gap-10">
               <div className="lg:col-span-6">
-                <span className="inline-flex items-center rounded-full bg-accent px-3.5 py-1 text-xs font-semibold text-accent-foreground">
+                <span className="inline-flex items-center rounded-2xl bg-accent px-3.5 py-1.5 text-xs font-semibold leading-snug text-accent-foreground sm:rounded-full sm:py-1">
                   {availability[locale]}
                 </span>
 

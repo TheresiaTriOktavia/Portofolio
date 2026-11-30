@@ -167,21 +167,33 @@ export function HeroSection({ profile }: HeroSectionProps) {
               />
             </motion.div>
 
-            {/* Display Headline (3-line balanced rhythm) */}
+            {/* Display Headline: Name clearly separated from Professional Title */}
             <motion.h1
               variants={itemVariants}
-              className="mt-4 text-[1.9rem] font-extrabold leading-[1.15] tracking-tight text-foreground sm:text-[2.35rem] lg:text-[2.6rem]"
+              className="mt-4 tracking-tight text-foreground"
             >
-              <span className="block">
+              <span className="block text-[1.9rem] font-extrabold leading-[1.18] sm:text-[2.35rem] lg:text-[2.6rem]">
                 {profile.headlinePrefix[locale]}{" "}
                 <span className="font-semibold italic text-accent-text underline decoration-accent decoration-[3px] underline-offset-[6px]">
                   {profile.name},
                 </span>
               </span>
-              <span className="mt-1 block">{profile.headlineRole[locale]}</span>
-              {profile.headlineSuffix && (
-                <span className="block">{profile.headlineSuffix[locale]}</span>
-              )}
+              <span className="mt-3.5 flex flex-wrap items-center gap-x-2.5 gap-y-1 text-lg font-bold leading-snug text-foreground sm:text-xl lg:text-[1.45rem]">
+                <span>{profile.headlineRole[locale]}</span>
+                {profile.headlineSuffix && (
+                  <>
+                    <span
+                      aria-hidden="true"
+                      className="font-semibold text-accent-text"
+                    >
+                      |
+                    </span>
+                    <span className="font-semibold text-primary">
+                      {profile.headlineSuffix[locale]}
+                    </span>
+                  </>
+                )}
+              </span>
             </motion.h1>
 
             {/* Concise Bio */}

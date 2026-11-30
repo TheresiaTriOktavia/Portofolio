@@ -37,8 +37,8 @@ export const PROFILE_DATA: ProfileData = {
     id: "Pengembang Web",
   },
   headlineSuffix: {
-    en: "Computer Science Graduate.",
-    id: "Lulusan Ilmu Komputer.",
+    en: "Computer Science Graduate",
+    id: "Lulusan Ilmu Komputer",
   },
   summary: {
     en: "Computer Science graduate with experience in web development and software engineering. I enjoy exploring different areas of technology, adapting to new challenges, and building practical solutions across various projects.",
@@ -117,8 +117,8 @@ export const PROFILE_DATA: ProfileData = {
     id: "Berdomisili di Indonesia",
   },
   availability: {
-    en: "Open to Junior Software Engineer & Web Developer roles",
-    id: "Terbuka untuk peluang Junior Software Engineer & Web Developer",
+    en: "Open to Junior Web Developer & Junior Software Developer Opportunities",
+    id: "Terbuka untuk Peluang Junior Web Developer & Junior Software Developer",
   },
   primaryCtaLabel: {
     en: "View My Portfolio",
@@ -180,8 +180,8 @@ export const CONTACT_DATA: ContactData = {
     id: "Mari Terhubung",
   },
   description: {
-    en: "Interested in collaborating or discussing opportunities in software development, web engineering, data processing, or IoT systems? Feel free to reach out.",
-    id: "Tertarik untuk berkolaborasi atau berdiskusi mengenai peluang di bidang software development, web engineering, pengolahan data, maupun sistem IoT? Silakan hubungi saya.",
+    en: "Interested in discussing job opportunities, collaborating on projects, or sharing ideas about web and software development? Feel free to reach out. I'd be happy to connect!",
+    id: "Tertarik berdiskusi mengenai peluang kerja, berkolaborasi dalam proyek, atau bertukar ide seputar pengembangan web dan perangkat lunak? Jangan ragu untuk menghubungi saya. Saya akan dengan senang hati terhubung!",
   },
   ctaLabel: {
     en: "Get in Touch",
