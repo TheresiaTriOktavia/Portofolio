@@ -1,7 +1,7 @@
 "use client";
 
 import Link from "next/link";
-import { ArrowLeft, ExternalLink, Mail, MapPin, Printer } from "lucide-react";
+import { ArrowLeft, ExternalLink, FileDown, Mail, MapPin, Printer } from "lucide-react";
 import { useLocale } from "@/components/layout/LocaleProvider";
 import { cn } from "@/lib/utils";
 import type {
@@ -80,10 +80,21 @@ export function CvPrintableView({
             })}
           </div>
 
+          {profile.cvUrl && (
+            <a
+              href={profile.cvUrl}
+              download={profile.cvFileName ?? "CV-Theresia-Tri-Oktavia.pdf"}
+              className="inline-flex items-center gap-2 rounded-full bg-primary px-5 py-2 text-xs font-semibold text-primary-foreground shadow-xs transition-colors hover:bg-primary-hover"
+            >
+              <FileDown className="h-3.5 w-3.5" aria-hidden="true" />
+              <span>{locale === "en" ? "Download PDF" : "Unduh PDF"}</span>
+            </a>
+          )}
+
           <button
             type="button"
             onClick={handlePrint}
-            className="inline-flex items-center gap-2 rounded-full bg-primary px-5 py-2 text-xs font-semibold text-primary-foreground shadow-xs transition-colors hover:bg-primary-hover cursor-pointer"
+            className="inline-flex items-center gap-2 rounded-full border border-border bg-surface px-4 py-2 text-xs font-semibold text-foreground shadow-xs transition-colors hover:border-primary hover:text-primary cursor-pointer"
           >
             <Printer className="h-3.5 w-3.5" aria-hidden="true" />
             <span>

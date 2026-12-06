@@ -170,6 +170,8 @@ export const PROFILE_DATA: ProfileData = {
     en: "Graduation portrait of Theresia Tri Oktavia",
     id: "Foto kelulusan Theresia Tri Oktavia",
   },
+  cvUrl: "/files/CV-Theresia-Tri-Oktavia.pdf",
+  cvFileName: "CV THERESIA TRI OKTAVIA.pdf",
   email: PRIMARY_EMAIL,
   socials: SOCIAL_LINKS,
 };
